@@ -1,0 +1,7 @@
+database.sqlite
+database.sqlite-shm
+database.sqlite-wal
+config
+crash.journal
+n8nEventLog*
+*.txt
